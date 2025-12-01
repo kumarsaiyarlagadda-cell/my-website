@@ -1,0 +1,78 @@
+html, body{
+    margin: 0;
+    background: #dbeefa;
+}
+header{
+    width: 100%;
+    height: 100px;
+    background: green;
+    color: white;
+}
+header nav{
+    width: 100%;
+    height: 30px;
+    background: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+header div{
+    width: 100%;
+    height: 70px;
+
+    /*Center Alignment*/
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+header div label{
+    font-size: 20pt;
+}
+header nav ul{
+     padding: 0; 
+     list-style: none; 
+     display: flex;
+}
+header nav ul li{
+    /* margin-left: 10px; */
+    /* margin-right: 10px; */
+    /* margin: top right bottom left; */
+    margin: 0 10px 0 10px
+}
+header nav ul li a{
+    color: white;
+    text-decoration: none;
+}
+header nav ul li a:hover{
+    text-decoration: underline;
+    cursor: pointer;
+}
+footer{
+    width: 100%;
+    height: 40px;
+    background: black;
+    color: white;
+    font-size: 8pt;
+
+    /* vertical center aligh of text */
+    line-height: 40px;
+    text-align: center;
+
+}
+section{
+    width: 100%;
+    height: calc(100% - 140px);
+    display: flex;
+    justify-content: center;
+}
+section div{
+    width: calc(100% - 100px);
+    height: 100px;
+    background: white;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+     
+}
